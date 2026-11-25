@@ -1,0 +1,73 @@
+Diagonal Matrix 
+---------------
+1572
+
+String
+----------
+58
+557
+2114
+
+
+
+
+
+
+Linear Search          
+-------------
+1920
+1929
+1470
+1480
+
+
+Binaray Search
+--------------
+704
+69
+278
+35
+374
+
+
+Bubble Sort
+--------------
+75
+905
+912
+
+
+Selection Sort
+--------------
+88
+
+
+Two Pointer
+-------------
+125
+680
+344
+977
+167
+26
+27
+283
+905
+1089
+
+
+
+Two Center(from center TwoEnds)
+-----------------------------
+1
+136
+485
+1295
+414
+
+
+
+count zeros 1920
+FindMax   1480
+Find Min  1929
+Count -ve nums -1365
