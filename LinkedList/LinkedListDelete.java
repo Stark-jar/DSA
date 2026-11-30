@@ -35,7 +35,7 @@ public class LinkedListDelete {
             System.out.println("Head is null");
             return;
         } else {
-            head = head.next;
+            head = head.next; //head = head.next;
         }
     }
 
@@ -50,7 +50,7 @@ public class LinkedListDelete {
         }
         Node current = head;
 
-        while(current.next.next != null){
+        while(current.next.next != null){  
             current = current.next;
         }
         current.next = null;
@@ -66,7 +66,7 @@ public class LinkedListDelete {
             return;
         }
         Node current = head;
-        for(int i = 1; i<postion-1; i++){
+        for(int i = 1; i<postion-1; i++){   
             if(current == null){
                 System.out.println("Invalid Postion");
                 return;
